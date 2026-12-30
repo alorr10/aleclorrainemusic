@@ -301,7 +301,7 @@ export default function MusicPlayer() {
                 {morePlaying === song.title && song.isVideo && (
                   <div className="more-video">
                     <ReactPlayer
-                      url={song.file}
+                      src={song.file}
                       playing
                       controls
                       width="100%"
@@ -312,7 +312,7 @@ export default function MusicPlayer() {
                 )}
                 {morePlaying === song.title && !song.isVideo && (
                   <ReactPlayer
-                    url={song.file}
+                    src={song.file}
                     playing
                     width="0"
                     height="0"
